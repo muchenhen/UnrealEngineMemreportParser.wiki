@@ -6,6 +6,9 @@ Welcome to the UnrealEngineMemreportParser wiki!
 
 [Memreport命令](Memreport命令.md)
 
-## Texture相关报告
+### Stats
 
-[Texture相关报告](Textures报告.md)
+[Stats相关](Stats报告.md)
+### Texture相关报告
+
+[Texture相关](Textures报告.md)
