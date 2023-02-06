@@ -9,6 +9,11 @@ Welcome to the UnrealEngineMemreportParser wiki!
 ### Stats
 
 [Stats相关](Stats报告.md)
+
+### Object
+
+[Object相关](Object报告.md)
 ### Texture相关报告
 
 [Texture相关](Textures报告.md)
+
