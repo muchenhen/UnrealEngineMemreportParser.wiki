@@ -4,23 +4,23 @@ Welcome to the UnrealEngineMemreportParser wiki!
 
 ## Memreport
 
-[Memreport命令](Memreport命令.md)
+[Memreport命令](Memreport命令)
 
 ### Stats
 
-[Stats相关](Stats报告.md)
+[Stats相关](Stats报告)
 
 ### Object
 
-[Object相关](Object报告.md)
+[Object相关](Object报告)
 
 ### RHI
 
-[RHI相关](RHI报告.md)
+[RHI相关](RHI报告)
 ## Levels
 
-[Levels相关](Levels.md)
+[Levels相关](Levels)
 ### Texture相关报告
 
-[Texture相关](Textures报告.md)
+[Texture相关](Textures报告)
 
